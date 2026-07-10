@@ -1,0 +1,6 @@
+{
+  "name": "Hat Bazar",
+  "description": "সম্পূর্ণ প্রফেশনাল ডিজিটাল প্রোডাক্ট বিক্রির ওয়েবসাইট",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
